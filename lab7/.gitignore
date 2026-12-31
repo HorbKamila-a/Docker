@@ -1,0 +1,16 @@
+*.pem
+*.key
+
+*.env
+.env.*
+
+.aws/
+credentials
+
+*.tar
+*.log
+*.swp
+*~
+
+__pycache__/
+*.pyc
